@@ -1,16 +1,16 @@
-# Lesson 1 Print function
+# Print
 print("Hello world")
-print("Im Learning python")
+print("I'm learning Python")
 
-# Lesson 2 Varibles
-name = "SATYEAH"
-age = 20
-# Lesson 3 Data Types
+# Variables and data types
 name = "SATYEAH"
 age = 20
 marks = 99.9
-is_student = true
+is_student = True
+
 print(name)
 print(age)
-print(float)
-print(boolen)
+print(marks)
+print(is_student)
+print(type(marks))
+print(type(is_student))
